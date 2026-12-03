@@ -1,0 +1,6 @@
+# Versions used to validate this standalone snapshot with Python 3.10.12.
+numpy==1.26.4
+opencv-python==4.8.1.78
+PyYAML==6.0.3
+scipy==1.15.3
+networkx==3.4.2
